@@ -1,0 +1,61 @@
+{
+  "$schema": "floorplan/architecture@1",
+  "project": {
+    "name": "WINCC_OA_LAB",
+    "summary": "Mapa inicial de módulos industriales a partir del árbol; relaciones WinCC OA y conexiones de runtime requieren revisión local.",
+    "entrypoints": []
+  },
+  "audience": "developers",
+  "include": [
+    "code",
+    "config",
+    "data",
+    "other"
+  ],
+  "ignore": [
+    "documentacion/**",
+    "floorplan/**",
+    "floorplan-review/**",
+    "**/node_modules/**",
+    "**/dist/**",
+    "**/artifacts/**",
+    "**/*.min.js",
+    "**/.env",
+    "**/.env.*",
+    "**/.npmrc",
+    "**/.yarnrc"
+  ],
+  "nodes": [
+    {
+      "id": "panels",
+      "label": "Paneles WinCC OA",
+      "kind": "ui",
+      "paths": [
+        "panels/**"
+      ],
+      "summary": "Paneles WinCC OA — agrupación comprobada por estructura del repositorio."
+    },
+    {
+      "id": "infra",
+      "label": "Configuración restante",
+      "kind": "infra",
+      "summary": "Archivos de infraestructura no asignados a un módulo específico.",
+      "paths": [
+        ".github/**",
+        "**"
+      ]
+    }
+  ],
+  "tour": [
+    {
+      "node": "panels",
+      "title": "Paneles WinCC OA",
+      "note": "Paneles WinCC OA — agrupación comprobada por estructura del repositorio."
+    },
+    {
+      "node": "infra",
+      "title": "Configuración restante",
+      "note": "Archivos de infraestructura no asignados a un módulo específico."
+    }
+  ]
+}
